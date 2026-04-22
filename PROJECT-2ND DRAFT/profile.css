@@ -1,0 +1,133 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+header{ 
+    background-color: white;
+    position: fixed;
+    width: 100%;
+}
+header img{
+    width: 70px;
+    height: 30px;
+    padding: 10px 80px 5px;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 20px 80px;
+  gap: 30px;
+  position: fixed;
+  top: 0;
+  right: 50;
+  width: 90%; 
+  justify-content: flex-end; 
+}
+nav li a {
+    color: #000;
+    text-decoration: none;
+    font-family: 'sans-serif';
+    font-weight: lighter;
+}
+.hero-section {
+  background-color: #4F7C82;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  padding: 100px 80px;
+}
+.hero-text {
+  display: flex;
+  flex-direction: column;    
+  align-items: flex-start;  
+  gap: 5px;                 
+  max-width: 600px;
+}
+.greeting {
+  color: rgba(255, 255, 255, 0.80);
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+}
+.hero-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  line-height: 1.2;
+  color: #ffffff;
+  font-weight: 700;
+}
+.hero-text h2 i {
+  font-style: italic;
+  color: #ffffff;
+}
+.hero-text h2 .highlight {
+  color: #d4a843;
+  font-style: normal;
+}
+.desc {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  line-height: 1.65;
+  max-width: 480px;
+}
+.about-section {
+  padding: 60px 80px;
+  margin: 0;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.about-header h2 {
+  font-size: 36px;
+  color: #2D5A5F;
+  margin-bottom: 20px;
+  font-family: 'Playfair Display', serif;
+}
+.about-header p {
+  font-family: 'Sans-serif';
+}
+.cards-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+.card {
+  background-color: #2D5A5F;
+  color: white;
+  padding: 30px;
+  flex: 1;
+  border-radius: 4px;
+}
+.card-title {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+.icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+.card ul {
+  list-style-position: inside;
+}
+.card li, .card p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: 300;
+}
+.edu-item h4 {
+  font-weight: 600;
+  margin-top: 10px;
+  display: inline-block;
+}
+.full-desc {
+  margin-top: 50px;
+}
