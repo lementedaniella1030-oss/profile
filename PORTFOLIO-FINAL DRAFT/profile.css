@@ -1,0 +1,404 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  background-color: white;
+  position: fixed;
+  z-index: 1000;
+  width: 100%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+  width: 70px;
+  height: auto;
+  padding: 10px 80px 5px;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+.hero-section img {
+  width: 300px;
+  height: 380px;
+  border-radius: 20px;
+  box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.button {
+  display: inline-block;
+  padding: 10px;
+  background-color: #e3bc6a;
+  color: #ffffff;
+  border-radius: 18px;
+  text-decoration: none;
+  justify-content: left;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 20px 70px;
+  gap: 30px;
+  position: fixed;
+  top: 0;
+  right: 50;
+  width: 90%;
+  justify-content: flex-end;
+}
+
+nav li a {
+  color: #000;
+  text-decoration: none;
+  font-family: 'sans-serif';
+  font-weight: lighter;
+}
+
+.hero-section {
+  background-color: #4F7C82;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  padding: 100px 80px;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  max-width: 600px;
+}
+
+.greeting {
+  color: rgba(255, 255, 255, 0.80);
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+}
+
+.hero-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  line-height: 1.2;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.hero-text h2 i {
+  font-style: italic;
+  color: #ffffff;
+}
+
+.hero-text h2 .highlight {
+  color: #d4a843;
+  font-style: normal;
+}
+
+.desc {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  line-height: 1.65;
+  max-width: 480px;
+}
+
+.about-section {
+  padding: 60px 80px;
+  margin: 0;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-header h2 {
+  font-size: 36px;
+  color: #2D5A5F;
+  margin-bottom: 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+.about-header p {
+  font-family: 'Sans-serif';
+}
+
+.cards-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.card {
+  background-color: #2D5A5F;
+  color: white;
+  padding: 30px;
+  flex: 1;
+  border-radius: 4px;
+}
+
+.card-title {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+
+.card-content ul,
+.card-content p {
+  margin-top: 20px;
+  padding: 0;
+  list-style-position: inside;
+}
+
+.card-content ul li {
+  margin-bottom: 8px;
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #d4a843;
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.card ul {
+  list-style-position: inside;
+}
+
+.card li p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: 300;
+}
+
+.edu-item h4 {
+  font-weight: 600;
+  margin-top: 10px;
+  display: inline-block;
+}
+
+.full-desc {
+  margin-top: 50px;
+}
+
+.project-section {
+  background-color: #cbd5d0;
+  padding: 50px 10%;
+  font-family: 'Sans-serif';
+}
+
+.project-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.project-header h2 {
+  font-size: 36px;
+  color: #24565C;
+  letter-spacing: 2px;
+  font-family: 'Playfair Display', serif;
+}
+
+.project-card {
+  display: flex;
+  align-items: stretch;
+  margin-bottom: 30px;
+  gap: 0;
+}
+
+.project-card img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+
+.project-info {
+  border: 5px solid #2c4c4c;
+  padding: 20px;
+  background-color: transparent;
+  flex: 1;
+  margin-left: -5px;
+}
+
+.project-info h3 {
+  color: #2c4c4c;
+  margin-top: 0;
+}
+
+.project-info p {
+  color: #444;
+  line-height: 1.5;
+  font-size: 0.9rem;
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.tag {
+  background-color: #e3bc6a;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #2c4c4c;
+}
+
+.contact-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-header h2 {
+  text-align: center;
+  color: #2c4c4c;
+  font-size: 36px;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 40px;
+  margin-top: 45px;
+
+}
+
+.contact-info-wrapper {
+  display: flex;
+  flex: 2;
+  gap: 30px;
+  min-width: 600px;
+}
+
+.contact-column {
+  flex: 1;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.contact-item .icon {
+  color: #d4a843;
+  font-size: 30px;
+  width: 50px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.contact-text h3 {
+  color: #24565C;
+  font-size: 16px;
+  margin: 0 0 5px 0;
+  font-family: 'Sans-serif';
+}
+
+.info-box {
+  background-color: #24565C;
+  padding: 10px 15px;
+  border-radius: 4px;
+  min-width: 250px;
+}
+
+.info-box p {
+  color: white;
+  margin: 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+.contact-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.contact-image img {
+  max-width: 100%;
+  width: 450px;
+  border-radius: 15px;
+  box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  border-top: 1px solid #ccc;
+  background-color: white;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  width: 70px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 25px;
+}
+
+.social-icons i {
+  color: #24565C;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.copyright {
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+  color: #777;
+  font-size: 12px;
+}
+
+/* Responsive para sa Mobile */
+@media (max-width: 900px) {
+  .contact-info-wrapper {
+    flex-direction: column;
+    min-width: 100%;
+  }
+
+  .contact-content {
+    flex-direction: column;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+}
